@@ -1,0 +1,33 @@
+@ApiMinima_HostAddress = http://localhost:5062
+
+GET {{ApiMinima_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{ApiMinima_HostAddress}}/todos/-1
+Accept: application/json
+
+###
+GET {{ApiMinima_HostAddress}}/todos/complete
+Accept: application/json
+###
+
+POST {{ApiMinima_HostAddress}}/todos/todoitems
+Accept: application/json
+Content-Type: application/json
+{
+  "Id":7,
+  "Title":"Nuevo Registro"
+}
+###
+
+PUT {{ApiMinima_HostAddress}}/todos/todoitems/6
+Accept: application/json
+Content-Type: application/json
+{
+  "Id":6,
+  "Title":"Actualizar Registro",
+  "IsComplete":true
+}
+###
